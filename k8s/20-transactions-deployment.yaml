@@ -15,12 +15,10 @@ spec:
       labels:
         app: transactions
     spec:
-      imagePullSecrets:
-        - name: ghcr-creds
       containers:
         - name: transactions
           image: ghcr.io/jkaur126/module_6_part3-transactions:latest
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           ports:
             - name: http
               containerPort: 3000
